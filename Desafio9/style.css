@@ -1,0 +1,205 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    padding: 30px 20px;
+}
+
+h1 {
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+    color: #2c3e50;
+    letter-spacing: 2px;
+}
+
+/* ── Links gerais ── */
+a {
+    color: #3498db;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ── Container centralizado (login/registro/editar) ── */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+}
+
+.box {
+    background: #fff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 420px;
+}
+
+.box h1 {
+    text-align: center;
+    font-size: 1.2rem;
+    margin-bottom: 24px;
+}
+
+/* ── Formulários ── */
+form label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin-bottom: 4px;
+    color: #555;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="password"] {
+    width: 100%;
+    padding: 9px 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 0.95rem;
+    margin-bottom: 16px;
+    transition: border-color 0.2s;
+}
+
+form input[type="text"]:focus,
+form input[type="email"]:focus,
+form input[type="password"]:focus {
+    border-color: #3498db;
+    outline: none;
+}
+
+/* Radio buttons */
+form input[type="radio"] {
+    margin-right: 5px;
+}
+
+form label[for="masculino"],
+form label[for="feminino"],
+form label[for="masculino_editar"],
+form label[for="feminino_editar"] {
+    display: inline;
+    font-weight: normal;
+    margin-right: 16px;
+}
+
+/* ── Botão submit ── */
+form input[type="submit"] {
+    background-color: #3498db;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: background-color 0.2s;
+}
+
+form input[type="submit"]:hover {
+    background-color: #2176ae;
+}
+
+/* ── Mensagem de erro ── */
+.mensagem p {
+    margin-top: 14px;
+    color: #e74c3c;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+/* ── Parágrafo de link (registre-se) ── */
+p {
+    margin-top: 16px;
+    font-size: 0.88rem;
+    color: #666;
+    text-align: center;
+}
+
+/* ── Tabela (portal) ── */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+table th {
+    background-color: #2c3e50;
+    color: #fff;
+    padding: 12px 14px;
+    font-size: 0.88rem;
+    text-align: left;
+}
+
+table td {
+    padding: 10px 14px;
+    font-size: 0.9rem;
+    border-bottom: 1px solid #eee;
+}
+
+table tr:last-child td {
+    border-bottom: none;
+}
+
+table tr:hover td {
+    background-color: #f7fafc;
+}
+
+/* Links de ação dentro da tabela */
+table td a {
+    margin-right: 8px;
+    font-size: 0.85rem;
+}
+
+table td a:last-child {
+    color: #e74c3c;
+}
+
+table td a:last-child:hover {
+    color: #c0392b;
+}
+
+/* ── Ações do portal (botões acima da tabela) ── */
+.acoes {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.acoes a {
+    background-color: #3498db;
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 5px;
+    font-size: 0.88rem;
+    transition: background-color 0.2s;
+}
+
+.acoes a:hover {
+    background-color: #2176ae;
+    text-decoration: none;
+}
+
+.acoes a.logout {
+    background-color: #e74c3c;
+}
+
+.acoes a.logout:hover {
+    background-color: #c0392b;
+}
